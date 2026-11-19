@@ -57,6 +57,11 @@ private val labList = listOf(
     LabItem("实验二 · 任务2 表格布局", "TableLayout：文件菜单（Hello TableLayout）", TableLayoutActivity::class.java),
     LabItem("实验二 · 任务3 约束布局·计算器", "ConstraintLayout：水平链等宽分布按键", CalculatorActivity::class.java),
     LabItem("实验二 · 任务4 火星航班预订", "ConstraintLayout：Guideline + 百分比约束", MarsActivity::class.java),
+    LabItem("实验三 · 任务1 ListView", "SimpleAdapter：图文列表 + Toast + 通知", ListViewActivity::class.java),
+    LabItem("实验三 · 任务2 自定义对话框", "AlertDialog：setView() 加载自定义布局", CustomDialogActivity::class.java),
+    LabItem("实验三 · 任务3 XML 菜单", "XML 菜单：字体大小 / 普通菜单项 / 字体颜色", XmlMenuActivity::class.java),
+    LabItem("实验三 · 任务4 上下文菜单", "ActionMode：长按多选 + 删除", ActionModeActivity::class.java),
+    LabItem("实验三 · 任务5 RecyclerView", "RecyclerView + Adapter + ViewHolder", RecyclerViewActivity::class.java),
 )
 
 @Composable

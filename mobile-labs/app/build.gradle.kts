@@ -39,6 +39,8 @@ dependencies {
     // 实验二起：传统 View 体系（Java + XML）
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)
+    // 实验三 · 任务5：RecyclerView
+    implementation(libs.androidx.recyclerview)
 
     // 实验一：Jetpack Compose（主页面 + HelloWorld）
     implementation(platform(libs.androidx.compose.bom))

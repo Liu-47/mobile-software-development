@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    实验三 · 任务2：自定义对话框的布局（配合 AlertDialog.Builder#setView 使用）
+    结构自上而下：橙色标题条 "ANOID APP" → 浅灰内容区（Username / Password 两个输入框，
+    输入框之间是细分割线）→ 底部 Cancel / Sign in 两个按钮。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- 橙色标题条 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dialog_title_bg"
+        android:gravity="center"
+        android:letterSpacing="0.18"
+        android:paddingVertical="18dp"
+        android:text="@string/lab3_t2_dialog_header"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- 内容区：两个输入框 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dialog_body_bg"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp">
+
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/dialog_input_line"
+            android:hint="@string/lab3_t2_username"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:paddingVertical="14dp"
+            android:textColor="@color/dialog_text"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/dialog_input_line"
+            android:hint="@string/lab3_t2_password"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:paddingVertical="14dp"
+            android:textColor="@color/dialog_text"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <!-- 底部按钮区 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/dialog_body_bg"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_dialog_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/lab3_t2_cancel"
+            android:textColor="@color/dialog_text"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnSignIn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_dialog_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/lab3_t2_sign_in"
+            android:textColor="@color/dialog_text"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    实验三 · 任务5：RecyclerView 的列表项
+    左侧圆形头像（背景是圆形 shape，配合 clipToOutline 把图片裁成圆形），
+    右侧上方是动物名称（点击它新增一条记录），下方显示序号。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="10dp">
+
+    <ImageView
+        android:id="@+id/ivAnimal"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_animal_avatar"
+        android:clipToOutline="true"
+        android:contentDescription="@string/lab3_t5_photo"
+        android:scaleType="centerCrop"
+        tools:src="@drawable/img_lion" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvAnimalName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:paddingVertical="2dp"
+            android:textColor="@color/dialog_text"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            tools:text="Lion" />
+
+        <TextView
+            android:id="@+id/tvAnimalNo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/menu_panel_tip"
+            android:textSize="13sp"
+            tools:text="第 1 只" />
+    </LinearLayout>
+</LinearLayout>

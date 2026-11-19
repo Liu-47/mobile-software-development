@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    实验三 · 任务4：ActionMode 上下文菜单的列表项
+    左侧机器人图标 + 右侧文字；选中状态下整行底色变蓝（由代码给根布局设置背景）。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/itemRoot"
+    android:layout_width="match_parent"
+    android:layout_height="?android:attr/listPreferredItemHeight"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <ImageView
+        android:id="@+id/ivRobot"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:contentDescription="@string/lab3_t4_robot"
+        android:src="@drawable/ic_android_robot" />
+
+    <TextView
+        android:id="@+id/tvItemName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_weight="1"
+        android:textColor="@color/dialog_text"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:text="One" />
+</LinearLayout>

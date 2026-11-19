@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- 实验三 · 任务1：Android 13(API 33) 起发通知需要运行时权限，必须在清单里声明 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -54,6 +57,43 @@
             android:exported="false"
             android:label="@string/mars_title"
             android:theme="@style/Theme.MobileLabs.NoActionBar" />
+
+        <!-- ══════ 实验三 · Android 界面组件 ══════ -->
+
+        <!-- 实验三 · 任务1：ListView（SimpleAdapter） -->
+        <activity
+            android:name=".ListViewActivity"
+            android:exported="false"
+            android:label="@string/lab3_t1_title"
+            android:theme="@style/Theme.MobileLabs.ClassicBars" />
+
+        <!-- 实验三 · 任务2：自定义布局 AlertDialog -->
+        <activity
+            android:name=".CustomDialogActivity"
+            android:exported="false"
+            android:label="@string/lab3_t2_title"
+            android:theme="@style/Theme.MobileLabs.ClassicBars" />
+
+        <!-- 实验三 · 任务3：XML 菜单 -->
+        <activity
+            android:name=".XmlMenuActivity"
+            android:exported="false"
+            android:label="@string/lab3_t3_title"
+            android:theme="@style/Theme.MobileLabs.ClassicBars" />
+
+        <!-- 实验三 · 任务4：ActionMode 上下文菜单 -->
+        <activity
+            android:name=".ActionModeActivity"
+            android:exported="false"
+            android:label="@string/lab3_t4_title"
+            android:theme="@style/Theme.MobileLabs.ClassicBars" />
+
+        <!-- 实验三 · 任务5：RecyclerView -->
+        <activity
+            android:name=".RecyclerViewActivity"
+            android:exported="false"
+            android:label="@string/lab3_t5_title"
+            android:theme="@style/Theme.MobileLabs.ClassicBars" />
     </application>
 
 </manifest>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    实验三 · 任务1 的通知小图标（Notification SmallIcon）。
+    注意：通知的小图标必须是纯色单层位图/矢量图，
+    不能直接用 @mipmap/ic_launcher——自适应图标（AdaptiveIconDrawable）
+    放在通知里会被系统判为非法，通知只会入队、不会真正发布。
+    为了"通知的 Icon 为应用程序图标"，这里照着 launcher 前景的图形
+    （胶囊形机身 + 触角）单独画了一份同形矢量图。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,5.5C8.9,5.5 6.4,8 6.4,11.1V15.6C6.4,16.5 7,17.1 7.9,17.1H16.1C17,17.1 17.6,16.5 17.6,15.6V11.1C17.6,8 15.1,5.5 12,5.5Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9.1,4.2L10.6,6.6H8.5L7.2,4.6Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.9,4.2L13.4,6.6H15.5L16.8,4.6Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M5.2,10.2 L2.6,8.2 M18.8,10.2 L21.4,8.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.6" />
+</vector>

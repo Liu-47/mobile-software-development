@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 实验三 · 任务4 使用的安卓机器人图标（矢量图，任意尺寸都不糊） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M7.5,26 L7.5,36 M40.5,26 L40.5,36 M17,43 L17,45.5 M31,43 L31,45.5"
+        android:strokeColor="#689F38"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17,11 L13.5,6.5 M31,11 L34.5,6.5"
+        android:strokeColor="#7CB342"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+
+    <path
+        android:fillColor="#7CB342"
+        android:pathData="M13.5,5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#7CB342"
+        android:pathData="M34.5,5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M10,24 A14,14 0 0 1 38,24 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,17m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,17m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M10,27 L38,27 L38,40 A2,2 0 0 1 36,42 L12,42 A2,2 0 0 1 10,40 Z" />
+</vector>

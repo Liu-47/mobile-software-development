@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    实验三 · 任务4：上下文操作模式（ActionMode）的菜单
+    只放一个"删除"图标项——图标用系统自带的垃圾桶 vector，
+    showAsAction="always" 保证它直接显示在 ActionMode 标题栏右侧。
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_delete"
+        android:icon="@android:drawable/ic_menu_delete"
+        android:title="@string/lab3_t4_delete"
+        app:showAsAction="always" />
+</menu>

@@ -1,5 +1,7 @@
 pluginManagement {
     repositories {
+        // 国内镜像优先：Google Maven 直连不通时由它兜底（实验三新增 RecyclerView 需要的）
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
         google {
             content {
                 includeGroupByRegex("com\\.android.*")
@@ -7,6 +9,7 @@ pluginManagement {
                 includeGroupByRegex("androidx.*")
             }
         }
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
         mavenCentral()
         gradlePluginPortal()
     }
@@ -17,7 +20,9 @@ plugins {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
         google()
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
         mavenCentral()
     }
 }
