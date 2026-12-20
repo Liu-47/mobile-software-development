@@ -62,6 +62,8 @@ private val labList = listOf(
     LabItem("实验三 · 任务3 XML 菜单", "XML 菜单：字体大小 / 普通菜单项 / 字体颜色", XmlMenuActivity::class.java),
     LabItem("实验三 · 任务4 上下文菜单", "ActionMode：长按多选 + 删除", ActionModeActivity::class.java),
     LabItem("实验三 · 任务5 RecyclerView", "RecyclerView + Adapter + ViewHolder", RecyclerViewActivity::class.java),
+    LabItem("实验四 · 任务1 Photo Picker", "Activity Result API：系统照片选择器 + 图片预览", PhotoPickerActivity::class.java),
+    LabItem("实验四 · 任务2 Intent 工具箱", "隐式 Intent：网页 / 拨号 / 短信 / 地图 / 邮件 / 分享 / 设置", IntentToolboxActivity::class.java),
 )
 
 @Composable

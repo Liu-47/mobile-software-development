@@ -15,6 +15,13 @@
 | 二 · 任务2 | `TableLayoutActivity` | 表格布局：文件菜单（Hello TableLayout） |
 | 二 · 任务3 | `CalculatorActivity` | 约束布局：水平链等宽分布的计算器按键 |
 | 二 · 任务4 | `MarsActivity` | 约束布局：Guideline + 百分比约束的火星航班预订页 |
+| 三 · 任务1 | `ListViewActivity` | SimpleAdapter：图文列表 + Toast + 通知 |
+| 三 · 任务2 | `CustomDialogActivity` | AlertDialog：setView() 加载自定义布局 |
+| 三 · 任务3 | `XmlMenuActivity` | XML 菜单：字体大小 / 普通菜单项 / 字体颜色 |
+| 三 · 任务4 | `ActionModeActivity` | ActionMode：长按多选 + 删除 |
+| 三 · 任务5 | `RecyclerViewActivity` | RecyclerView + Adapter + ViewHolder |
+| 四 · 任务1 | `PhotoPickerActivity` | Activity Result API：Photo Picker 图片选择与预览 |
+| 四 · 任务2 | `IntentToolboxActivity` | 隐式 Intent：网页 / 拨号 / 短信 / 地图 / 邮件 / 分享 / 设置 |
 
 ## 开发环境
 

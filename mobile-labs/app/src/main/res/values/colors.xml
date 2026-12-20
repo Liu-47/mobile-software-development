@@ -51,4 +51,10 @@
 
     <!-- 实验三 · 任务5：RecyclerView 顶部提示条 -->
     <color name="recycler_hint_bg">#FFF4F4F4</color>
+
+    <!-- 实验四 · Android Intent -->
+    <color name="lab4_frame_bg">#FFF7F7F7</color>
+    <color name="lab4_frame_stroke">#FFCCCCCC</color>
+    <color name="lab4_hint_text">#FF888888</color>
+    <color name="lab4_intent_text">#FF333333</color>
 </resources>

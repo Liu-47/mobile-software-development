@@ -120,4 +120,34 @@
     <string name="lab3_t5_photo">动物图片</string>
     <string name="lab3_t5_index">第 %1$d 只</string>
     <string name="lab3_t5_added">已新增一只 %1$s</string>
+
+    <!-- ══════ 实验四 · Android Intent ══════ -->
+
+    <!-- 实验四 · 任务1：Photo Picker 图片选择与预览 -->
+    <string name="lab4_t1_title">Photo Picker 图片选择</string>
+    <string name="lab4_t1_tip">点击按钮打开系统照片选择器，选中的图片会显示在这里</string>
+    <string name="lab4_t1_pick">选择图片</string>
+    <string name="lab4_t1_placeholder">暂无图片</string>
+    <string name="lab4_t1_preview_desc">已选图片预览</string>
+    <string name="lab4_t1_repick">重新选择</string>
+    <string name="lab4_t1_picked">已更新预览图片</string>
+
+    <!-- 实验四 · 任务2：隐式 Intent 工具箱 -->
+    <string name="lab4_t2_title">Intent 工具箱</string>
+    <string name="lab4_t2_tip">点击下方按钮，通过隐式 Intent 调用系统应用</string>
+    <string name="lab4_t2_web">打开网页</string>
+    <string name="lab4_t2_dial">打开拨号界面</string>
+    <string name="lab4_t2_sms">编辑短信</string>
+    <string name="lab4_t2_sms_body">你好，这是实验四通过隐式 Intent 预填的短信内容。</string>
+    <string name="lab4_t2_map">打开地图</string>
+    <string name="lab4_t2_email">编辑邮件</string>
+    <string name="lab4_t2_email_subject">实验四 · Intent 邮件测试</string>
+    <string name="lab4_t2_email_body">这是一封通过隐式 Intent 预填收件人、主题和正文的邮件。</string>
+    <string name="lab4_t2_share">分享文本</string>
+    <string name="lab4_t2_share_content">我在做《移动软件开发》实验四：Android Intent</string>
+    <string name="lab4_t2_share_title">分享文本到</string>
+    <string name="lab4_t2_settings">打开系统设置</string>
+    <string name="lab4_t2_no_app">设备上没有可以处理该请求的应用</string>
+    <string name="lab4_t2_no_map">没有找到地图应用</string>
+    <string name="lab4_t2_no_email">没有找到邮件应用</string>
 </resources>
