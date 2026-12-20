@@ -7,6 +7,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -69,7 +71,8 @@ private val labList = listOf(
 @Composable
 fun LabListScreen(modifier: Modifier = Modifier) {
     val context = LocalContext.current
-    Column(modifier = modifier.fillMaxSize()) {
+    // 实验条目会越来越多，必须可滚动，否则后面的实验在屏幕外点不到
+    Column(modifier = modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         Text(
             text = "移动软件开发 · 实验目录",
             fontSize = 22.sp,

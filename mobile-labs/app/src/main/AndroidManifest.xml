@@ -102,14 +102,14 @@
             android:name=".PhotoPickerActivity"
             android:exported="false"
             android:label="@string/lab4_t1_title"
-            android:theme="@style/Theme.MobileLabs.ClassicBars" />
+            android:theme="@style/Theme.MobileLabs.ClassicBars.LightStatusBar" />
 
         <!-- 实验四 · 任务2：隐式 Intent 工具箱 -->
         <activity
             android:name=".IntentToolboxActivity"
             android:exported="false"
             android:label="@string/lab4_t2_title"
-            android:theme="@style/Theme.MobileLabs.ClassicBars" />
+            android:theme="@style/Theme.MobileLabs.ClassicBars.LightStatusBar" />
     </application>
 
 </manifest>
